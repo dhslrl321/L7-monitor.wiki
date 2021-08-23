@@ -1,3 +1,7 @@
+# 프로젝트 노션
+
+[BORI-BoB 산출물](https://bori-bob.notion.site/BORI-BoB-1ed1cb17740b4e1a824377b3b568dde2)
+
 ### [개발명세서](https://www.notion.so/5139bbcdcd8d4be49e7065e6630a5674) 
 
 ### [한 쪽 기획서](https://www.notion.so/2e6474d63a104fe28421093b4a36a6bf) 
